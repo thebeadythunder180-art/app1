@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Leaning Habit Tracker",
+  "description": "A minimal fitness and habit-tracking app designed for reducing thigh and glute size through low-resistance cardio, stretching, and upper-body maintenance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
